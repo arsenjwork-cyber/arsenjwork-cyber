@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+My name is **Arseni**! And I create a games, mechanics, prototypes on Unity engine. I'am always open to job offers!
+I speak **English**, **Russian**, and a little bit **Germany**.
+
+My projects on **Itch.io** -- https://arsenj-studio.itch.io
+
+I specialize in developing control mechanics, animating mechanics, and creating interactive systems.
